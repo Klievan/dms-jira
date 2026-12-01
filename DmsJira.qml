@@ -6,6 +6,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 import "AdfBuilder.js" as Adf
 
 PluginComponent {
@@ -392,7 +393,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: "task_alt"
                 size: Theme.iconSizeSmall
                 color: root.pillColor
@@ -416,7 +417,7 @@ PluginComponent {
         Column {
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: "task_alt"
                 size: Theme.iconSizeSmall
                 color: root.pillColor
@@ -557,7 +558,7 @@ PluginComponent {
                     }
 
                     // Issue type icon.
-                    DankIcon {
+                    DIcon {
                         name: root.typeIcon(row.typeName)
                         size: Theme.iconSizeSmall
                         color: Theme.surfaceVariantText
@@ -830,7 +831,7 @@ PluginComponent {
             anchors.centerIn: parent
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 visible: chip.icon.length > 0
                 name: chip.icon
                 size: Theme.iconSizeSmall
